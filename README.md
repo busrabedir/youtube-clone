@@ -1,22 +1,32 @@
-# Kütüphaneler
+# 🎬 YouTube Clone 
 
-- react
-- axios
-- react-router-dom
-- react-icons
-- tailwindcss
+YouTube arayüzünü taklit eden, videoları oynatabileceğiniz, arama yapabileceğiniz ve Shorts özelliklerini görüntüleyebileceğiniz modern bir React uygulaması.
 
-# Kaynaklar
+## 📽️ Preview
+![youtube-clone gif](https://github.com/user-attachments/assets/1f0bdae9-1566-4534-b8f7-c9d0de94ee7a)
 
-- API: https://rapidapi.com/ytjar/api/yt-api
 
-# Guide
+## ✨ Özellikler
+- Ana sayfa, trendler ve kategorilere göre video listesi.  
+- Videoları izleyebilme ve detay sayfasında açıklama, kanal bilgisi ve yorumları görüntüleme.  
+- Shorts ve ilgili videolar sekmesi.  
+- Responsive sidebar ve modern kullanıcı arayüzü.  
+- API üzerinden canlı veri çekme. 
 
-- Projeyi çalıştırmak için öncelikle .env.example dosyasında belirtilen ortam değişkenlerini tanımla
+## 🛠️ Kullanılan Teknolojiler
+- **React**  
+- **React Router DOM**  
+- **Axios**  
+- **TailwindCSS**  
+- **React Icons**  
+- **RapidAPI (YouTube API)**  
 
-- npm i ile bağımlıkları indir
+## Kurulum 💻
+1. Depoyu klonlayın
+2. .env.example dosyasında belirtilen ortam değişkenlerini tanımlayın
+3. npm i ile bağımlıkları indirin
+4. npm run dev ile projeyi ayağa kaldırın
 
-- npm run dev ile projeyi ayağa kaldır
-# youtube-clone
-# youtube-clone
-# youtube-clone
+## Kaynak
+API: https://rapidapi.com/ytjar/api/yt-api
+
