@@ -6,6 +6,10 @@ YouTube arayüzünü taklit eden, videoları oynatabileceğiniz, arama yapabilec
 ![youtube-clone gif](https://github.com/user-attachments/assets/1f0bdae9-1566-4534-b8f7-c9d0de94ee7a)
 
 
+🔗 Live Demo:
+
+👉https://youtube-clone-proje.netlify.app
+
 ## ✨ Özellikler
 - Ana sayfa, trendler ve kategorilere göre video listesi.  
 - Videoları izleyebilme ve detay sayfasında açıklama, kanal bilgisi ve yorumları görüntüleme.  
